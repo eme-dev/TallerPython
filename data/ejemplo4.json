@@ -1,0 +1,30 @@
+{
+    "datos_generales": {
+        "nombre_cliente": "",
+        "ruc": ""
+    },
+    "respuestas": {
+        "1_nombre_completo_del_solicitante": "",
+        "2_numero_de_documento_dni_o_carnet_de_extranjeria": "",
+        "3_fecha_de_nacimiento": "",
+        "4_estado_civil": "",
+        "5_direccion_actual_completa": "",
+        "6_distrito_provincia_departamento": "",
+        "7_telefono_celular": "",
+        "8_correo_electronico": "",
+        "9_actividad_economica_o_rubro_del_negocio": "",
+        "10_antiguedad_en_el_negocio_en_años": "",
+        "11_ingresos_mensuales_promedio": "",
+        "12_monto_solicitado_del_prestamo": "",
+        "13_plazo_solicitado_en_meses": "",
+        "14_destino_del_prestamo": "",
+        "15_tiene_codeudor_o_garante": "",
+        "16_nombre_completo_del_codeudor_o_garante": "",
+        "17_numero_de_documento_del_codeudor_o_garante": "",
+        "18_ingresos_mensuales_del_codeudor_o_garante": "",
+        "19_declara_tener_deudas_en_otras_entidades": "",
+        "20_acepta_consulta_en_centrales_de_riesgo": "",
+        "21_fecha_y_hora_de_la_entrevista": "",
+        "22_firma_del_cliente_o_huella_digital": null
+    }
+}
